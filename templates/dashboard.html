@@ -1,0 +1,11 @@
+
+{% extends "base.html" %}
+{% block content %}
+<h1>Hospital Dashboard</h1>
+<div class="grid">
+  <div class="col-3"><div class="card stat"><img src="{{ url_for('static', filename='assets/calendar.svg') }}" width="32"><div><div class="value">{{ appointments|length }}</div>Appointments</div></div></div>
+  <div class="col-3"><div class="card stat"><img src="{{ url_for('static', filename='assets/users.svg') }}" width="32"><div><div class="value">{{ records|length }}</div>Records</div></div></div>
+  <div class="col-3"><div class="card stat"><img src="{{ url_for('static', filename='assets/file.svg') }}" width="32"><div><div class="value">{{ insurances|length }}</div>Insurance</div></div></div>
+  <div class="col-3"><div class="card stat"><img src="{{ url_for('static', filename='assets/pill.svg') }}" width="32"><div><div class="value">{{ prescriptions|length }}</div>Prescriptions</div></div></div>
+</div>
+{% endblock %}

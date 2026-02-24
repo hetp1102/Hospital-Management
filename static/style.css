@@ -1,0 +1,14 @@
+
+/* (Same CSS as designed earlier, shortened for brevity) */
+body { margin:0; font-family: Arial, sans-serif; background:#0b1020; color:#e5e7eb; }
+.nav { display:flex; justify-content:space-between; padding:12px 20px; background:#020617; }
+.nav a { color:white; margin-left:10px; text-decoration:none; }
+.container { max-width:1200px; margin:0 auto; padding:20px; }
+.card { background:#0f172a; border-radius:12px; padding:16px; margin-bottom:16px; }
+.grid { display:grid; grid-template-columns:repeat(12,1fr); gap:16px; }
+.col-3{grid-column:span 3;} .col-6{grid-column:span 6;} .col-12{grid-column:span 12;}
+.stat{display:flex; gap:10px; align-items:center;}
+.stat .value{font-size:24px; font-weight:bold;}
+.table{width:100%;}
+input,textarea,button{padding:8px; margin:5px 0;}
+button{background:#38bdf8; border:none; cursor:pointer;}
